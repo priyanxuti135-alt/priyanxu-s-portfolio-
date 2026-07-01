@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Priyanxu's Portfolio</title>
+  <meta name="description" content="Portfolio of Priyanshu Tiwari — Web Designer, Videographer and Creative Designer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bgfx" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-label="Loading portfolio">
+    <div class="loader-aura"></div>
+    <div class="mini-laptop">
+      <div class="anime-badge"><span></span></div>
+      <div class="lap-screen">
+        <div class="screen-bar"><b></b><b></b><b></b><small>PT_OS</small></div>
+        <div class="typing-zone">
+          <p class="mono white">WELCOME SEQUENCE</p>
+          <h1 id="typeWelcome"></h1>
+          <p id="loadText" class="loader-line">opening digital lab...</p>
+          <div class="loader-progress"><span id="loadBar"></span></div>
+          <strong id="loadCount">0%</strong>
+        </div>
+      </div>
+      <div class="lap-base">
+        <div class="keys">
+          <em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em>
+          <em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em>
+          <em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">PT</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text reveal">
+        <p class="mono">CREATIVE SYSTEM ONLINE</p>
+        <h1>Hy, I'm <span>Priyanshu</span></h1>
+        <p class="role">I create <b id="role">futuristic websites</b></p>
+        <p class="lead">Web designer, videographer and graphic designer building clean, cinematic and responsive digital experiences.</p>
+        <div class="buttons">
+          <a class="btn main" href="#work">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art reveal" id="tiltHero">
+        <div class="glow-ring"></div>
+        <img src="assets/chibi-coffee.png" alt="Chibi Priyanshu working on laptop" />
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="title reveal">
+        <p class="mono">PROJECT SHOWCASE</p>
+        <h2>My Website Projects</h2>
+        <p>Add your real website links here. No messy images — just clean futuristic browser cards.</p>
+      </div>
+      <div class="projects">
+        <article class="project reveal"><div class="browser"><div class="dots"><span></span><span></span><span></span><small>project-one.com</small></div><div class="screen blue"><h3>NGO Website</h3><p>Donation • Gallery • Events</p></div></div><h3>Khushi Ki Udaan</h3><p>Responsive NGO website with modern layout and sections.</p><a href="#">Live Preview →</a></article>
+        <article class="project reveal"><div class="browser"><div class="dots"><span></span><span></span><span></span><small>brand-ui.design</small></div><div class="screen purple"><h3>Business UI</h3><p>Landing • Branding • Leads</p></div></div><h3>Business Landing Page</h3><p>Premium page for brands, services and client conversion.</p><a href="#">Live Preview →</a></article>
+        <article class="project reveal"><div class="browser"><div class="dots"><span></span><span></span><span></span><small>motion.studio</small></div><div class="screen cyan"><h3>Motion Work</h3><p>Reels • Edits • Graphics</p></div></div><h3>Video & Motion Showcase</h3><p>A place to show edits, reels, thumbnails and motion graphics.</p><a href="#">View Work →</a></article>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="title reveal"><p class="mono">SKILL STACK</p><h2>Design. Develop. Animate.</h2></div>
+      <div class="chips reveal"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Python</span><span>Open AI</span><span>Canva</span><span>Capcut</span><span>After Effects</span></div>
+    </section>
+
+    <section class="motion section">
+      <div class="motion-card reveal"><img src="assets/chibi-laptop.png" alt="Chibi using laptop" /><div><p class="mono">MOTION GRAPHICS</p><h2>Clean motion, not messy effects.</h2><p>Floating cards, glowing screens, soft particles, moving grid and scroll reveal animations are added for a futuristic feel.</p></div></div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="title reveal">
+        <p class="mono">CLIENT TRUST</p>
+        <h2>What Clients Say</h2>
+        <p>Real work, clean design and smooth digital experiences built with care.</p>
+      </div>
+
+      <div class="review-stats reveal">
+        <div><strong>100+</strong><span>Projects Ideas</span></div>
+        <div><strong>5.0</strong><span>Creative Rating</span></div>
+        <div><strong>98%</strong><span>Satisfaction Focus</span></div>
+      </div>
+
+      <div class="review-slider reveal" aria-label="Client reviews slider">
+        <div class="review-track">
+        <article class="review-card reveal">
+          <div class="stars-row">★★★★★</div>
+          <p>“Priyanshu delivered a clean, modern and responsive website with premium animations.”</p>
+          <h3>Khushi Ki Udaan NGO</h3>
+          <span>Website Design</span>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars-row">★★★★★</div>
+          <p>“Professional communication, quick delivery and a beautiful final product that felt premium.”</p>
+          <h3>Local Business Client</h3>
+          <span>Landing Page</span>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars-row">★★★★★</div>
+          <p>“The UI feels modern and every interaction is smooth. Exactly what we wanted.”</p>
+          <h3>Startup Founder</h3>
+          <span>UI Experience</span>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars-row">★★★★★</div>
+          <p>“Creative ideas combined with strong technical skills. Highly recommended for modern websites.”</p>
+          <h3>Creative Agency</h3>
+          <span>Web Design</span>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars-row">★★★★★</div>
+          <p>“Our website is now faster, cleaner and much easier for visitors to use on mobile.”</p>
+          <h3>NGO Team Member</h3>
+          <span>Responsive Build</span>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars-row">★★★★★</div>
+          <p>“Amazing attention to detail. The final design looked better than the original concept.”</p>
+          <h3>Freelance Client</h3>
+          <span>Branding & Design</span>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars-row">★★★★★</div>
+          <p>“Excellent animations and a polished user experience. The portfolio feels professional.”</p>
+          <h3>UI/UX Enthusiast</h3>
+          <span>Motion Design</span>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars-row">★★★★★</div>
+          <p>“Very responsive throughout the project and always open to feedback. Great experience.”</p>
+          <h3>Business Owner</h3>
+          <span>Client Project</span>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars-row">★★★★★</div>
+          <p>“Creative, reliable and committed to high-quality work. Would definitely collaborate again.”</p>
+          <h3>Returning Client</h3>
+          <span>Creative Development</span>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars-row">★★★★★</div>
+          <p>“From design to deployment, everything was handled professionally. The final result speaks for itself.”</p>
+          <h3>Digital Brand Manager</h3>
+          <span>Full Website</span>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="title reveal"><p class="mono">CONNECT</p><h2>Let's build something cool.</h2></div>
+      <div class="socials reveal"><a href="mailto:priyanxuti135@gmail.com">Email</a><a href="https://www.instagram.com/priyaaanxu/" target="_blank" rel="noreferrer">Instagram</a><a href="https://github.com/priyanxuti135-alt" target="_blank" rel="noreferrer">GitHub</a><a href="https://wa.me/919616090989" target="_blank" rel="noreferrer">WhatsApp</a></div>
+    </section>
+  </main>
+
+  <div class="mobile-socials" aria-label="Quick contact"><a href="https://www.instagram.com/priyaaanxu/" target="_blank" rel="noreferrer">IG</a><a href="https://github.com/priyanxuti135-alt" target="_blank" rel="noreferrer">GH</a><a href="https://wa.me/919616090989" target="_blank" rel="noreferrer">WA</a></div>
+  <footer class="site-credit"><span>Designed & Developed by</span><b>priyanxu</b><small>© 2026 All Rights Reserved</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
